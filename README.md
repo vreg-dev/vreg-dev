@@ -1,4 +1,4 @@
-# Gervasious Maingi | Vreg-dev 🔐
+# Fidel Makau | Vreg-dev 🔐
 
 **Cybersecurity Analyst | Network Security | Python Automation**  
 📍 Nairobi, Kenya | 🌍 Open to Remote Opportunities
